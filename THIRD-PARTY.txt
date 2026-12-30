@@ -4,7 +4,7 @@ three.js, including its SMAA pass (Jimenez et al., MIT) and the meshoptimizer de
 Saira font by Omnibus-Type: SIL Open Font License 1.1, text in assets/fonts/OFL-Saira.txt
 Body shapes, base skin textures, eyebrows, eyelashes, eyes: MakeHuman project, CC0 1.0
 Movement: based on data from the CMU Graphics Lab Motion Capture Database (http://mocap.cs.cmu.edu), created with funding from NSF EIA-0196217; BVH conversion by Bruce Hahne
-Wood textures: Poly Haven (https://polyhaven.com), CC0 1.0
+Wood textures and fabric surfaces: Poly Haven (https://polyhaven.com), CC0 1.0
 Sounds: clips from FSD50K / Freesound, only clips under CC0 1.0
 Commentary: computer voices made with Qwen3-TTS (Apache License 2.0). No real person is speaking
 
